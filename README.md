@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=f5v1Zb6-Frs' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/f5v1Zb6-Frs/mqdefault.jpg' alt='Nvidia perdió a su CEO por un caso de espionaje' />
+  </a>
   <a href='https://www.youtube.com/watch?v=iI79ogVxRGM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/iI79ogVxRGM/mqdefault.jpg' alt='GTA 6 se hizo SIN IA: 600.000 animaciones a mano' />
   </a>
@@ -94,9 +97,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/watch?v=1zJ939nVqCk' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/1zJ939nVqCk/mqdefault.jpg' alt='¡EL JUEGO DEL AÑO? 🦎 Mecha Chameleon Gameplay' />
-  </a>
-  <a href='https://www.youtube.com/watch?v=hsH8I7AmdvA' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/hsH8I7AmdvA/mqdefault.jpg' alt='¡El fin de los juegos físicos! PlayStation confirma el cambio radical.' />
   </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
