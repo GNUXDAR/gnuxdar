@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/K8yTjyU2Nb4' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/K8yTjyU2Nb4/mqdefault.jpg' alt='nvidia era jensen huang' />
+  </a>
   <a href='https://www.youtube.com/shorts/31wJPgXUIFA' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/31wJPgXUIFA/mqdefault.jpg' alt='NVIDIAa se quedo sin ceo' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/lyFsACNOXJE' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/lyFsACNOXJE/mqdefault.jpg' alt='#gta6 datos curiosos' />
-  </a>
-  <a href='https://www.youtube.com/shorts/9BkFJ7R2RHw' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/9BkFJ7R2RHw/mqdefault.jpg' alt='#gta6 que significa gta 6 para la industria?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
