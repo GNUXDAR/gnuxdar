@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/zk-tAMtVsbY' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/zk-tAMtVsbY/mqdefault.jpg' alt='nvidia y espias de china?' />
+  </a>
   <a href='https://www.youtube.com/shorts/K8yTjyU2Nb4' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/K8yTjyU2Nb4/mqdefault.jpg' alt='nvidia era jensen huang' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/y-OiDhtk2Ow' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/y-OiDhtk2Ow/mqdefault.jpg' alt='#gta6 gta 7 se hara con ia?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/lyFsACNOXJE' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/lyFsACNOXJE/mqdefault.jpg' alt='#gta6 datos curiosos' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
