@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=mL7cjsQOGlk' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/mL7cjsQOGlk/mqdefault.jpg' alt='12 horas de lofi pixel art 🎧 Programa y estudia conmigo (mañana, tarde y noche)' />
+  </a>
   <a href='https://www.youtube.com/watch?v=f5v1Zb6-Frs' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/f5v1Zb6-Frs/mqdefault.jpg' alt='Nvidia perdió a su CEO por un caso de espionaje' />
   </a>
@@ -95,15 +98,15 @@ Coming soon — certificates will appear here when available.
   <a href='https://www.youtube.com/watch?v=3RZAHthiqlo' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/3RZAHthiqlo/mqdefault.jpg' alt='&quot;Analizando&quot; la WEB OFICIAL de La Velada del Año y los Peleadores 🥊' />
   </a>
-  <a href='https://www.youtube.com/watch?v=1zJ939nVqCk' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/1zJ939nVqCk/mqdefault.jpg' alt='¡EL JUEGO DEL AÑO? 🦎 Mecha Chameleon Gameplay' />
-  </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
 
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/0xYFHMBGIXM' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/0xYFHMBGIXM/mqdefault.jpg' alt='nvidia por que te afecta?' />
+  </a>
   <a href='https://www.youtube.com/shorts/AGIjqlBzaKE' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/AGIjqlBzaKE/mqdefault.jpg' alt='nvidia se desplomo y subio 31%' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/K8yTjyU2Nb4' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/K8yTjyU2Nb4/mqdefault.jpg' alt='nvidia era jensen huang' />
-  </a>
-  <a href='https://www.youtube.com/shorts/31wJPgXUIFA' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/31wJPgXUIFA/mqdefault.jpg' alt='NVIDIAa se quedo sin ceo' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
