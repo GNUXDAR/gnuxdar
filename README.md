@@ -104,17 +104,17 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/wzP7MHXuhMA' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/wzP7MHXuhMA/mqdefault.jpg' alt='hizo bien nvidia al recontratar a su CEO?' />
+  </a>
+  <a href='https://www.youtube.com/shorts/snW8VPshVzo' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/snW8VPshVzo/mqdefault.jpg' alt='nvidia y el bus factor' />
+  </a>
   <a href='https://www.youtube.com/shorts/0xYFHMBGIXM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/0xYFHMBGIXM/mqdefault.jpg' alt='nvidia por que te afecta?' />
   </a>
   <a href='https://www.youtube.com/shorts/AGIjqlBzaKE' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/AGIjqlBzaKE/mqdefault.jpg' alt='nvidia se desplomo y subio 31%' />
-  </a>
-  <a href='https://www.youtube.com/shorts/zk-tAMtVsbY' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/zk-tAMtVsbY/mqdefault.jpg' alt='nvidia y espias de china?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/K8yTjyU2Nb4' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/K8yTjyU2Nb4/mqdefault.jpg' alt='nvidia era jensen huang' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
