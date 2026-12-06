@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=dtcw8A69ltw' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/dtcw8A69ltw/mqdefault.jpg' alt='PHP no es el único: Node, Python y Java también cayeron (Node2Shell, Java4Shell)' />
+  </a>
   <a href='https://www.youtube.com/watch?v=mL7cjsQOGlk' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/mL7cjsQOGlk/mqdefault.jpg' alt='12 horas de lofi pixel art 🎧 Programa y estudia conmigo (mañana, tarde y noche)' />
   </a>
@@ -95,15 +98,15 @@ Coming soon — certificates will appear here when available.
   <a href='https://www.youtube.com/watch?v=2et891_A0WU' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/2et891_A0WU/mqdefault.jpg' alt='PHP2Shell: la vulnerabilidad crítica de PHP (CVSS 9.2) — quién está en riesgo y cómo actualizar' />
   </a>
-  <a href='https://www.youtube.com/watch?v=3RZAHthiqlo' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/3RZAHthiqlo/mqdefault.jpg' alt='&quot;Analizando&quot; la WEB OFICIAL de La Velada del Año y los Peleadores 🥊' />
-  </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
 
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/JuByJreAeaM' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/JuByJreAeaM/mqdefault.jpg' alt='php no es el unico que cayo!' />
+  </a>
   <a href='https://www.youtube.com/shorts/wzP7MHXuhMA' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/wzP7MHXuhMA/mqdefault.jpg' alt='hizo bien nvidia al recontratar a su CEO?' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/0xYFHMBGIXM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/0xYFHMBGIXM/mqdefault.jpg' alt='nvidia por que te afecta?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/AGIjqlBzaKE' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/AGIjqlBzaKE/mqdefault.jpg' alt='nvidia se desplomo y subio 31%' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
