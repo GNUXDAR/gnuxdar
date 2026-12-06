@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/YQ-yeCCKoMo' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/YQ-yeCCKoMo/mqdefault.jpg' alt='que significa 2shell?' />
+  </a>
   <a href='https://www.youtube.com/shorts/JuByJreAeaM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/JuByJreAeaM/mqdefault.jpg' alt='php no es el unico que cayo!' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/snW8VPshVzo' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/snW8VPshVzo/mqdefault.jpg' alt='nvidia y el bus factor' />
-  </a>
-  <a href='https://www.youtube.com/shorts/0xYFHMBGIXM' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/0xYFHMBGIXM/mqdefault.jpg' alt='nvidia por que te afecta?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
