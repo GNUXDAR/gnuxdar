@@ -104,17 +104,17 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/kT9ccvMGoWQ' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/kT9ccvMGoWQ/mqdefault.jpg' alt='Node2Shell por donde entra?' />
+  </a>
+  <a href='https://www.youtube.com/shorts/KIsVdxogJPI' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/KIsVdxogJPI/mqdefault.jpg' alt='php no es el unico, node2shell, brotli' />
+  </a>
   <a href='https://www.youtube.com/shorts/YQ-yeCCKoMo' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/YQ-yeCCKoMo/mqdefault.jpg' alt='que significa 2shell?' />
   </a>
   <a href='https://www.youtube.com/shorts/JuByJreAeaM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/JuByJreAeaM/mqdefault.jpg' alt='php no es el unico que cayo!' />
-  </a>
-  <a href='https://www.youtube.com/shorts/wzP7MHXuhMA' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/wzP7MHXuhMA/mqdefault.jpg' alt='hizo bien nvidia al recontratar a su CEO?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/snW8VPshVzo' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/snW8VPshVzo/mqdefault.jpg' alt='nvidia y el bus factor' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
