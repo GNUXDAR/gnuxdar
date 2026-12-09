@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/uvXCBx5brBQ' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/uvXCBx5brBQ/mqdefault.jpg' alt='tu servidor java esta en riesgo java4shell' />
+  </a>
   <a href='https://www.youtube.com/shorts/PtnFt_xqoGQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/PtnFt_xqoGQ/mqdefault.jpg' alt='php no es el unico, esta java4shell' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/kT9ccvMGoWQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/kT9ccvMGoWQ/mqdefault.jpg' alt='Node2Shell por donde entra?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/KIsVdxogJPI' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/KIsVdxogJPI/mqdefault.jpg' alt='php no es el unico, node2shell, brotli' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
