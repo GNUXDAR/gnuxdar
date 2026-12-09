@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/PtnFt_xqoGQ' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/PtnFt_xqoGQ/mqdefault.jpg' alt='php no es el unico, esta java4shell' />
+  </a>
   <a href='https://www.youtube.com/shorts/YqD7jUImw7s' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/YqD7jUImw7s/mqdefault.jpg' alt='que tan grave Node2Shell con 9.2?' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/KIsVdxogJPI' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/KIsVdxogJPI/mqdefault.jpg' alt='php no es el unico, node2shell, brotli' />
-  </a>
-  <a href='https://www.youtube.com/shorts/YQ-yeCCKoMo' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/YQ-yeCCKoMo/mqdefault.jpg' alt='que significa 2shell?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
