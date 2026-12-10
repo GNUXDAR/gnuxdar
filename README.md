@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/LGt1Xoajwho' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/LGt1Xoajwho/mqdefault.jpg' alt='PHP volvio a caer #phpaftershell' />
+  </a>
   <a href='https://www.youtube.com/shorts/uvXCBx5brBQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/uvXCBx5brBQ/mqdefault.jpg' alt='tu servidor java esta en riesgo java4shell' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/YqD7jUImw7s' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/YqD7jUImw7s/mqdefault.jpg' alt='que tan grave Node2Shell con 9.2?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/kT9ccvMGoWQ' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/kT9ccvMGoWQ/mqdefault.jpg' alt='Node2Shell por donde entra?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
