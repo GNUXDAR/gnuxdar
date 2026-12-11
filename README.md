@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/1BxbCZ8K3xk' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/1BxbCZ8K3xk/mqdefault.jpg' alt='El lenguaje no te protege! Actualiza!' />
+  </a>
   <a href='https://www.youtube.com/shorts/XdkAmtmJN9I' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/XdkAmtmJN9I/mqdefault.jpg' alt='Que  actualizar segun tu stack' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/LGt1Xoajwho' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/LGt1Xoajwho/mqdefault.jpg' alt='PHP volvio a caer #phpaftershell' />
-  </a>
-  <a href='https://www.youtube.com/shorts/uvXCBx5brBQ' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/uvXCBx5brBQ/mqdefault.jpg' alt='tu servidor java esta en riesgo java4shell' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
