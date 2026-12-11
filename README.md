@@ -104,17 +104,17 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/XdkAmtmJN9I' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/XdkAmtmJN9I/mqdefault.jpg' alt='Que  actualizar segun tu stack' />
+  </a>
+  <a href='https://www.youtube.com/shorts/ER1R9DwcziI' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/ER1R9DwcziI/mqdefault.jpg' alt='PHP y https en mayusculas' />
+  </a>
   <a href='https://www.youtube.com/shorts/LGt1Xoajwho' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/LGt1Xoajwho/mqdefault.jpg' alt='PHP volvio a caer #phpaftershell' />
   </a>
   <a href='https://www.youtube.com/shorts/uvXCBx5brBQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/uvXCBx5brBQ/mqdefault.jpg' alt='tu servidor java esta en riesgo java4shell' />
-  </a>
-  <a href='https://www.youtube.com/shorts/PtnFt_xqoGQ' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/PtnFt_xqoGQ/mqdefault.jpg' alt='php no es el unico, esta java4shell' />
-  </a>
-  <a href='https://www.youtube.com/shorts/YqD7jUImw7s' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/YqD7jUImw7s/mqdefault.jpg' alt='que tan grave Node2Shell con 9.2?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
