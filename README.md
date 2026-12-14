@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=_kWhOrBVXbs' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/_kWhOrBVXbs/mqdefault.jpg' alt='¿Laravel está dejando PHP? Laravel Rust y Laravel Go, explicados' />
+  </a>
   <a href='https://www.youtube.com/watch?v=dtcw8A69ltw' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/dtcw8A69ltw/mqdefault.jpg' alt='PHP no es el único: Node, Python y Java también cayeron (Node2Shell, Java4Shell)' />
   </a>
@@ -94,9 +97,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/watch?v=f3ettKmm1sg' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/f3ettKmm1sg/mqdefault.jpg' alt='La IA no es un escudo mágico: las nuevas vulnerabilidades de la ciberseguridad' />
-  </a>
-  <a href='https://www.youtube.com/watch?v=2et891_A0WU' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/2et891_A0WU/mqdefault.jpg' alt='PHP2Shell: la vulnerabilidad crítica de PHP (CVSS 9.2) — quién está en riesgo y cómo actualizar' />
   </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
