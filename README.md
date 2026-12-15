@@ -104,17 +104,17 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/qjQJk31e1Uo' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/qjQJk31e1Uo/mqdefault.jpg' alt='Laravel RUST 18 veces mas rapido' />
+  </a>
+  <a href='https://www.youtube.com/shorts/xZD42bPEJyo' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/xZD42bPEJyo/mqdefault.jpg' alt='Laravel rust y Laravel go' />
+  </a>
   <a href='https://www.youtube.com/shorts/1BxbCZ8K3xk' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/1BxbCZ8K3xk/mqdefault.jpg' alt='El lenguaje no te protege! Actualiza!' />
   </a>
   <a href='https://www.youtube.com/shorts/XdkAmtmJN9I' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/XdkAmtmJN9I/mqdefault.jpg' alt='Que  actualizar segun tu stack' />
-  </a>
-  <a href='https://www.youtube.com/shorts/ER1R9DwcziI' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/ER1R9DwcziI/mqdefault.jpg' alt='PHP y https en mayusculas' />
-  </a>
-  <a href='https://www.youtube.com/shorts/LGt1Xoajwho' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/LGt1Xoajwho/mqdefault.jpg' alt='PHP volvio a caer #phpaftershell' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
