@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/uTyNIXM5vdQ' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/uTyNIXM5vdQ/mqdefault.jpg' alt='Laravel rust en dos meses con ia' />
+  </a>
   <a href='https://www.youtube.com/shorts/RVmVjsa5rCI' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/RVmVjsa5rCI/mqdefault.jpg' alt='Laravel php se acaba?' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/xZD42bPEJyo' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/xZD42bPEJyo/mqdefault.jpg' alt='Laravel rust y Laravel go' />
-  </a>
-  <a href='https://www.youtube.com/shorts/1BxbCZ8K3xk' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/1BxbCZ8K3xk/mqdefault.jpg' alt='El lenguaje no te protege! Actualiza!' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
