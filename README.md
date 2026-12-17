@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/RVmVjsa5rCI' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/RVmVjsa5rCI/mqdefault.jpg' alt='Laravel php se acaba?' />
+  </a>
   <a href='https://www.youtube.com/shorts/qjQJk31e1Uo' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/qjQJk31e1Uo/mqdefault.jpg' alt='Laravel RUST 18 veces mas rapido' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/1BxbCZ8K3xk' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/1BxbCZ8K3xk/mqdefault.jpg' alt='El lenguaje no te protege! Actualiza!' />
-  </a>
-  <a href='https://www.youtube.com/shorts/XdkAmtmJN9I' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/XdkAmtmJN9I/mqdefault.jpg' alt='Que  actualizar segun tu stack' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
