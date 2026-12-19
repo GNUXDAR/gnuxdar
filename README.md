@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/Roxggo_lPpM' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/Roxggo_lPpM/mqdefault.jpg' alt='IA en wordpress 7 2?' />
+  </a>
   <a href='https://www.youtube.com/shorts/Td8hSCXcDOA' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Td8hSCXcDOA/mqdefault.jpg' alt='que haria yo, Laravel Rust o Laravel Go?' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/RVmVjsa5rCI' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/RVmVjsa5rCI/mqdefault.jpg' alt='Laravel php se acaba?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/qjQJk31e1Uo' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/qjQJk31e1Uo/mqdefault.jpg' alt='Laravel RUST 18 veces mas rapido' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
