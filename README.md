@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=647RfuQyATY' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/647RfuQyATY/mqdefault.jpg' alt='WordPress se está preparando para que la IA trabaje en tu sitio (WordPress 7.2)' />
+  </a>
   <a href='https://www.youtube.com/watch?v=_kWhOrBVXbs' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/_kWhOrBVXbs/mqdefault.jpg' alt='¿Laravel está dejando PHP? Laravel Rust y Laravel Go, explicados' />
   </a>
@@ -94,9 +97,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/watch?v=KQj15lML9ZQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/KQj15lML9ZQ/mqdefault.jpg' alt='Ahora sí está acabado PHP? Por qué todos lo odian (y sigue dominando la web)' />
-  </a>
-  <a href='https://www.youtube.com/watch?v=f3ettKmm1sg' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/f3ettKmm1sg/mqdefault.jpg' alt='La IA no es un escudo mágico: las nuevas vulnerabilidades de la ciberseguridad' />
   </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
