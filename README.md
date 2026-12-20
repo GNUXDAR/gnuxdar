@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=zuu2ewHLPX0' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/zuu2ewHLPX0/mqdefault.jpg' alt='Mozilla habló de mi trabajo en MDN' />
+  </a>
   <a href='https://www.youtube.com/watch?v=647RfuQyATY' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/647RfuQyATY/mqdefault.jpg' alt='WordPress se está preparando para que la IA trabaje en tu sitio (WordPress 7.2)' />
   </a>
@@ -95,15 +98,15 @@ Coming soon — certificates will appear here when available.
   <a href='https://www.youtube.com/watch?v=2rp9MKua76E' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/2rp9MKua76E/mqdefault.jpg' alt='¿Ahora sí está acabado jQuery? La librería que salvó la web' />
   </a>
-  <a href='https://www.youtube.com/watch?v=KQj15lML9ZQ' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/KQj15lML9ZQ/mqdefault.jpg' alt='Ahora sí está acabado PHP? Por qué todos lo odian (y sigue dominando la web)' />
-  </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
 
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/I_ZPcrCbgJw' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/I_ZPcrCbgJw/mqdefault.jpg' alt='Wordpress 7.2 creado por mas de 800 personas' />
+  </a>
   <a href='https://www.youtube.com/shorts/Roxggo_lPpM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Roxggo_lPpM/mqdefault.jpg' alt='IA en wordpress 7 2?' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/uTyNIXM5vdQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/uTyNIXM5vdQ/mqdefault.jpg' alt='Laravel rust en dos meses con ia' />
-  </a>
-  <a href='https://www.youtube.com/shorts/RVmVjsa5rCI' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/RVmVjsa5rCI/mqdefault.jpg' alt='Laravel php se acaba?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
