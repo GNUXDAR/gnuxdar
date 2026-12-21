@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/6XgeQNXWIuY' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/6XgeQNXWIuY/mqdefault.jpg' alt='wordpress 7.2 las imagenes en el navegador y php 8 6' />
+  </a>
   <a href='https://www.youtube.com/shorts/7D00qyEMV2U' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/7D00qyEMV2U/mqdefault.jpg' alt='Mozilla habló de mi trabajo en MDN 😮 #mozilla #mdn' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/Roxggo_lPpM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Roxggo_lPpM/mqdefault.jpg' alt='IA en wordpress 7 2?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/Td8hSCXcDOA' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/Td8hSCXcDOA/mqdefault.jpg' alt='que haria yo, Laravel Rust o Laravel Go?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
