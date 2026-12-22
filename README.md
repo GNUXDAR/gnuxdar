@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/HdTP72G3pK0' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/HdTP72G3pK0/mqdefault.jpg' alt='wordpress y los agentes de ia' />
+  </a>
   <a href='https://www.youtube.com/shorts/QRxAeY50CuY' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/QRxAeY50CuY/mqdefault.jpg' alt='¿Qué ha hecho Mozilla por internet? #firefox' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/7D00qyEMV2U' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/7D00qyEMV2U/mqdefault.jpg' alt='Mozilla habló de mi trabajo en MDN 😮 #mozilla #mdn' />
-  </a>
-  <a href='https://www.youtube.com/shorts/I_ZPcrCbgJw' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/I_ZPcrCbgJw/mqdefault.jpg' alt='Wordpress 7.2 creado por mas de 800 personas' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
