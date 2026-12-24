@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/6Xi_BTxupq8' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/6Xi_BTxupq8/mqdefault.jpg' alt='Wordpress pierde terreno' />
+  </a>
   <a href='https://www.youtube.com/shorts/ZairNus9LIM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/ZairNus9LIM/mqdefault.jpg' alt='Cómo hice más fácil contribuir a MDN #opensource' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/QRxAeY50CuY' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/QRxAeY50CuY/mqdefault.jpg' alt='¿Qué ha hecho Mozilla por internet? #firefox' />
-  </a>
-  <a href='https://www.youtube.com/shorts/6XgeQNXWIuY' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/6XgeQNXWIuY/mqdefault.jpg' alt='wordpress 7.2 las imagenes en el navegador y php 8 6' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
