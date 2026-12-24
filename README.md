@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/u25Zlfpxr10' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/u25Zlfpxr10/mqdefault.jpg' alt='¿Por qué importa la documentación en español? #mdn' />
+  </a>
   <a href='https://www.youtube.com/shorts/6Xi_BTxupq8' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/6Xi_BTxupq8/mqdefault.jpg' alt='Wordpress pierde terreno' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/HdTP72G3pK0' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/HdTP72G3pK0/mqdefault.jpg' alt='wordpress y los agentes de ia' />
-  </a>
-  <a href='https://www.youtube.com/shorts/QRxAeY50CuY' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/QRxAeY50CuY/mqdefault.jpg' alt='¿Qué ha hecho Mozilla por internet? #firefox' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
