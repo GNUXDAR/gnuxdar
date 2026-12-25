@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/u-3k8Pyw3e0' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/u-3k8Pyw3e0/mqdefault.jpg' alt='Cómo ayudar a MDN en español #mdn' />
+  </a>
   <a href='https://www.youtube.com/shorts/veSiSSPR3Ks' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/veSiSSPR3Ks/mqdefault.jpg' alt='vas actualizar a wordpress 7.2? lo que haría yo' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/6Xi_BTxupq8' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/6Xi_BTxupq8/mqdefault.jpg' alt='Wordpress pierde terreno' />
-  </a>
-  <a href='https://www.youtube.com/shorts/ZairNus9LIM' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/ZairNus9LIM/mqdefault.jpg' alt='Cómo hice más fácil contribuir a MDN #opensource' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
