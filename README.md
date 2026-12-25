@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/veSiSSPR3Ks' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/veSiSSPR3Ks/mqdefault.jpg' alt='vas actualizar a wordpress 7.2? lo que haría yo' />
+  </a>
   <a href='https://www.youtube.com/shorts/u25Zlfpxr10' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/u25Zlfpxr10/mqdefault.jpg' alt='¿Por qué importa la documentación en español? #mdn' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/ZairNus9LIM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/ZairNus9LIM/mqdefault.jpg' alt='Cómo hice más fácil contribuir a MDN #opensource' />
-  </a>
-  <a href='https://www.youtube.com/shorts/HdTP72G3pK0' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/HdTP72G3pK0/mqdefault.jpg' alt='wordpress y los agentes de ia' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
