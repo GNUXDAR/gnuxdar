@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/EDLN_roVD7M' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/EDLN_roVD7M/mqdefault.jpg' alt='todo se reescribe en rust?' />
+  </a>
   <a href='https://www.youtube.com/shorts/u-3k8Pyw3e0' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/u-3k8Pyw3e0/mqdefault.jpg' alt='Cómo ayudar a MDN en español #mdn' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/u25Zlfpxr10' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/u25Zlfpxr10/mqdefault.jpg' alt='¿Por qué importa la documentación en español? #mdn' />
-  </a>
-  <a href='https://www.youtube.com/shorts/6Xi_BTxupq8' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/6Xi_BTxupq8/mqdefault.jpg' alt='Wordpress pierde terreno' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
