@@ -74,6 +74,9 @@ Coming soon — certificates will appear here when available.
 -->
 <!-- YOUTUBE-VIDEOS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/watch?v=26dPuw46gqQ' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/26dPuw46gqQ/mqdefault.jpg' alt='¿Por qué TODO se está reescribiendo en Rust? (y si te toca aprenderlo)' />
+  </a>
   <a href='https://www.youtube.com/watch?v=zuu2ewHLPX0' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/zuu2ewHLPX0/mqdefault.jpg' alt='Mozilla habló de mi trabajo en MDN' />
   </a>
@@ -95,15 +98,15 @@ Coming soon — certificates will appear here when available.
   <a href='https://www.youtube.com/watch?v=iI79ogVxRGM' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/iI79ogVxRGM/mqdefault.jpg' alt='GTA 6 se hizo SIN IA: 600.000 animaciones a mano' />
   </a>
-  <a href='https://www.youtube.com/watch?v=2rp9MKua76E' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/2rp9MKua76E/mqdefault.jpg' alt='¿Ahora sí está acabado jQuery? La librería que salvó la web' />
-  </a>
 </p>
 <!-- YOUTUBE-VIDEOS:END -->
 
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/Z_p2B924qXQ' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/Z_p2B924qXQ/mqdefault.jpg' alt='somos una api  intermediarios entre dos ias' />
+  </a>
   <a href='https://www.youtube.com/shorts/rLiSURvE49w' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/rLiSURvE49w/mqdefault.jpg' alt='Lo que pedí a Santa' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/u-3k8Pyw3e0' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/u-3k8Pyw3e0/mqdefault.jpg' alt='Cómo ayudar a MDN en español #mdn' />
-  </a>
-  <a href='https://www.youtube.com/shorts/veSiSSPR3Ks' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/veSiSSPR3Ks/mqdefault.jpg' alt='vas actualizar a wordpress 7.2? lo que haría yo' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
