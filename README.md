@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/hr_Jn0qLkio' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/hr_Jn0qLkio/mqdefault.jpg' alt='¿Qué es Rust? Explicado fácil 🦀' />
+  </a>
   <a href='https://www.youtube.com/shorts/Z_p2B924qXQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Z_p2B924qXQ/mqdefault.jpg' alt='somos una api  intermediarios entre dos ias' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/EDLN_roVD7M' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/EDLN_roVD7M/mqdefault.jpg' alt='todo se reescribe en rust?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/u-3k8Pyw3e0' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/u-3k8Pyw3e0/mqdefault.jpg' alt='Cómo ayudar a MDN en español #mdn' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
