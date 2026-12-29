@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/gkQj6Cht1Hs' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/gkQj6Cht1Hs/mqdefault.jpg' alt='¿Por qué Linux, Ubuntu y Google se pasan a Rust?' />
+  </a>
   <a href='https://www.youtube.com/shorts/hr_Jn0qLkio' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/hr_Jn0qLkio/mqdefault.jpg' alt='¿Qué es Rust? Explicado fácil 🦀' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/rLiSURvE49w' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/rLiSURvE49w/mqdefault.jpg' alt='Lo que pedí a Santa' />
-  </a>
-  <a href='https://www.youtube.com/shorts/EDLN_roVD7M' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/EDLN_roVD7M/mqdefault.jpg' alt='todo se reescribe en rust?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
