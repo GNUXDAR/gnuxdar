@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/Iu8QfqorMoI' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/Iu8QfqorMoI/mqdefault.jpg' alt='Rust hace tus herramientas hasta 30× más rápidas' />
+  </a>
   <a href='https://www.youtube.com/shorts/gkQj6Cht1Hs' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/gkQj6Cht1Hs/mqdefault.jpg' alt='¿Por qué Linux, Ubuntu y Google se pasan a Rust?' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/Z_p2B924qXQ' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Z_p2B924qXQ/mqdefault.jpg' alt='somos una api  intermediarios entre dos ias' />
-  </a>
-  <a href='https://www.youtube.com/shorts/rLiSURvE49w' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/rLiSURvE49w/mqdefault.jpg' alt='Lo que pedí a Santa' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
