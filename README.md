@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/vlAdNCoA96o' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/vlAdNCoA96o/mqdefault.jpg' alt='como sobreviví 2026?' />
+  </a>
   <a href='https://www.youtube.com/shorts/Iu8QfqorMoI' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Iu8QfqorMoI/mqdefault.jpg' alt='Rust hace tus herramientas hasta 30× más rápidas' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/hr_Jn0qLkio' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/hr_Jn0qLkio/mqdefault.jpg' alt='¿Qué es Rust? Explicado fácil 🦀' />
-  </a>
-  <a href='https://www.youtube.com/shorts/Z_p2B924qXQ' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/Z_p2B924qXQ/mqdefault.jpg' alt='somos una api  intermediarios entre dos ias' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
