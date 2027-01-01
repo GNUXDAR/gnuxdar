@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/h5k1o1nQCeE' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/h5k1o1nQCeE/mqdefault.jpg' alt='La IA hará más famosos a los lenguajes compilados' />
+  </a>
   <a href='https://www.youtube.com/shorts/VOe3FqN9wog' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/VOe3FqN9wog/mqdefault.jpg' alt='lo que cobramos los programadores' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/Iu8QfqorMoI' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/Iu8QfqorMoI/mqdefault.jpg' alt='Rust hace tus herramientas hasta 30× más rápidas' />
-  </a>
-  <a href='https://www.youtube.com/shorts/gkQj6Cht1Hs' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/gkQj6Cht1Hs/mqdefault.jpg' alt='¿Por qué Linux, Ubuntu y Google se pasan a Rust?' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
