@@ -104,6 +104,9 @@ Coming soon — certificates will appear here when available.
 ### 🎬 Latest Shorts
 <!-- YOUTUBE-SHORTS:START -->
 <p align="center">
+  <a href='https://www.youtube.com/shorts/nc0BkYRn3Ow' target='_blank'>
+    <img width='23%' src='https://img.youtube.com/vi/nc0BkYRn3Ow/mqdefault.jpg' alt='Microsoft rehízo TypeScript… y NO eligió Rust' />
+  </a>
   <a href='https://www.youtube.com/shorts/h5k1o1nQCeE' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/h5k1o1nQCeE/mqdefault.jpg' alt='La IA hará más famosos a los lenguajes compilados' />
   </a>
@@ -112,9 +115,6 @@ Coming soon — certificates will appear here when available.
   </a>
   <a href='https://www.youtube.com/shorts/vlAdNCoA96o' target='_blank'>
     <img width='23%' src='https://img.youtube.com/vi/vlAdNCoA96o/mqdefault.jpg' alt='como sobreviví 2026?' />
-  </a>
-  <a href='https://www.youtube.com/shorts/Iu8QfqorMoI' target='_blank'>
-    <img width='23%' src='https://img.youtube.com/vi/Iu8QfqorMoI/mqdefault.jpg' alt='Rust hace tus herramientas hasta 30× más rápidas' />
   </a>
 </p>
 <!-- YOUTUBE-SHORTS:END -->
